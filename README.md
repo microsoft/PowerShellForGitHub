@@ -229,3 +229,5 @@ Please refer to [SECURITY.md](./SECURITY.md).
 ## Privacy Policy
 
 For more information, refer to Microsoft's [Privacy Policy](https://go.microsoft.com/fwlink/?LinkID=521839).
+- Renew
+- 
