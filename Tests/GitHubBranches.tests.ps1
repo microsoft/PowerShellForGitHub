@@ -470,7 +470,7 @@ Describe 'GitHubBranches\Get-GitHubRepositoryBranchProtectionRule' {
         }
 
         AfterAll -ScriptBlock {
-            if ($repo)
+            if (Get-Variable -Name repo -ErrorAction SilentlyContinue)
             {
                 Remove-GitHubRepository -Uri $repo.svn_url -Confirm:$false
             }
@@ -723,7 +723,7 @@ Describe 'GitHubBranches\New-GitHubRepositoryBranchProtectionRule' {
     }
 
     AfterAll -ScriptBlock {
-        if ($repo)
+        if (Get-Variable -Name repo -ErrorAction SilentlyContinue)
         {
             Remove-GitHubRepository -Uri $repo.svn_url -Confirm:$false
         }
@@ -785,7 +785,7 @@ Describe 'GitHubBranches\Remove-GitHubRepositoryBranchProtectionRule' {
 
     }
     AfterAll -ScriptBlock {
-        if ($repo)
+        if (Get-Variable -Name repo -ErrorAction SilentlyContinue)
         {
             Remove-GitHubRepository -Uri $repo.svn_url -Confirm:$false
         }

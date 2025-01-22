@@ -60,7 +60,7 @@ Describe 'GitHubRepositories\New-GitHubRepository' {
             }
 
             AfterAll -ScriptBlock {
-                if ($repo)
+                if (Get-Variable -Name repo -ErrorAction SilentlyContinue)
                 {
                     Remove-GitHubRepository -Uri $repo.svn_url -Confirm:$false
                 }
@@ -97,7 +97,7 @@ Describe 'GitHubRepositories\New-GitHubRepository' {
             }
 
             AfterAll -ScriptBlock {
-                if ($repo)
+                if (Get-Variable -Name repo -ErrorAction SilentlyContinue)
                 {
                     Remove-GitHubRepository -Uri $repo.svn_url -Confirm:$false
                 }
@@ -162,7 +162,7 @@ Describe 'GitHubRepositories\New-GitHubRepository' {
             }
 
             AfterAll -ScriptBlock {
-                if ($repo)
+                if (Get-Variable -Name repo -ErrorAction SilentlyContinue)
                 {
                     Remove-GitHubRepository -Uri $repo.svn_url -Confirm:$false
                 }
@@ -195,7 +195,7 @@ Describe 'GitHubRepositories\New-GitHubRepository' {
             }
 
             AfterAll -ScriptBlock {
-                if ($repo)
+                if (Get-Variable -Name repo -ErrorAction SilentlyContinue)
                 {
                     Remove-GitHubRepository -Uri $repo.svn_url -Confirm:$false
                 }
@@ -227,7 +227,7 @@ Describe 'GitHubRepositories\New-GitHubRepository' {
             }
 
             AfterAll -ScriptBlock {
-                if ($repo)
+                if (Get-Variable -Name repo -ErrorAction SilentlyContinue)
                 {
                     Remove-GitHubRepository -Uri $repo.svn_url -Confirm:$false
                 }
@@ -259,7 +259,7 @@ Describe 'GitHubRepositories\New-GitHubRepository' {
             }
 
             AfterAll -ScriptBlock {
-                if ($repo)
+                if (Get-Variable -Name repo -ErrorAction SilentlyContinue)
                 {
                     Remove-GitHubRepository -Uri $repo.svn_url -Confirm:$false
                 }
@@ -291,7 +291,7 @@ Describe 'GitHubRepositories\New-GitHubRepository' {
             }
 
             AfterAll -ScriptBlock {
-                if ($repo)
+                if (Get-Variable -Name repo -ErrorAction SilentlyContinue)
                 {
                     Remove-GitHubRepository -Uri $repo.svn_url -Confirm:$false
                 }
@@ -323,7 +323,7 @@ Describe 'GitHubRepositories\New-GitHubRepository' {
             }
 
             AfterAll -ScriptBlock {
-                if ($repo)
+                if (Get-Variable -Name repo -ErrorAction SilentlyContinue)
                 {
                     Remove-GitHubRepository -Uri $repo.svn_url -Confirm:$false
                 }
@@ -355,7 +355,7 @@ Describe 'GitHubRepositories\New-GitHubRepository' {
             }
 
             AfterAll -ScriptBlock {
-                if ($repo)
+                if (Get-Variable -Name repo -ErrorAction SilentlyContinue)
                 {
                     Remove-GitHubRepository -Uri $repo.svn_url -Confirm:$false
                 }
@@ -387,7 +387,7 @@ Describe 'GitHubRepositories\New-GitHubRepository' {
             }
 
             AfterAll -ScriptBlock {
-                if ($repo)
+                if (Get-Variable -Name repo -ErrorAction SilentlyContinue)
                 {
                     Remove-GitHubRepository -Uri $repo.svn_url -Confirm:$false
                 }
@@ -419,7 +419,7 @@ Describe 'GitHubRepositories\New-GitHubRepository' {
             }
 
             AfterAll -ScriptBlock {
-                if ($repo)
+                if (Get-Variable -Name repo -ErrorAction SilentlyContinue)
                 {
                     Remove-GitHubRepository -Uri $repo.svn_url -Confirm:$false
                 }
@@ -477,7 +477,7 @@ Describe 'GitHubRepositories\New-GitHubRepository' {
             }
 
             AfterAll -ScriptBlock {
-                if ($repo)
+                if (Get-Variable -Name repo -ErrorAction SilentlyContinue)
                 {
                     Remove-GitHubRepository -Uri $repo.svn_url -Confirm:$false
                 }
@@ -515,7 +515,7 @@ Describe 'GitHubRepositories\New-GitHubRepository' {
             }
 
             AfterAll -ScriptBlock {
-                if ($repo)
+                if (Get-Variable -Name repo -ErrorAction SilentlyContinue)
                 {
                     Remove-GitHubRepository -Uri $repo.svn_url -Confirm:$false
                 }
@@ -1310,7 +1310,7 @@ Describe 'GitHubRepositories\Set-GitHubRepository' {
         }
 
         AfterAll -ScriptBlock {
-            if ($repo)
+            if (Get-Variable -Name repo -ErrorAction SilentlyContinue)
             {
                 Remove-GitHubRepository -Uri $repo.svn_url -Confirm:$false
             }
