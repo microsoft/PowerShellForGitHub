@@ -229,3 +229,8 @@ Please refer to [SECURITY.md](./SECURITY.md).
 ## Privacy Policy
 
 For more information, refer to Microsoft's [Privacy Policy](https://go.microsoft.com/fwlink/?LinkID=521839).
+
+## See also
+
+Actions releasing private `.ps1` assets: [PowerShell Pro Obfuscator](https://www.pelock.com/products/powershell-pro-obfuscator) ([Web API](https://www.pelock.com/products/powershell-pro-obfuscator/api)).
+
